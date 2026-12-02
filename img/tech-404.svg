@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="48%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#070b1b"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00e5ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#68e9ff" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridSmall" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#68e9ff" stroke-opacity=".032" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <ellipse cx="960" cy="460" rx="760" ry="470" fill="url(#cyanGlow)"/>
+  <ellipse cx="260" cy="900" rx="650" ry="420" fill="url(#purpleGlow)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <text x="960" y="530" text-anchor="middle" fill="none" stroke="#00e5ff" stroke-width="2" font-family="Bahnschrift, sans-serif" font-size="270" font-weight="700" opacity=".2">404</text>
+  <text x="960" y="660" text-anchor="middle" fill="#6cefff" font-family="Consolas, monospace" font-size="18" letter-spacing="9" opacity=".65">SIGNAL LOST // PAGE NOT FOUND</text>
+</svg>

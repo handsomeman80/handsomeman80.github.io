@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102246"/><stop offset="1" stop-color="#030712"/></linearGradient>
+    <pattern id="grid6" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5da9ff" stroke-opacity=".06"/></pattern>
+    <filter id="glow6"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg6)"/>
+  <rect width="800" height="450" fill="url(#grid6)"/>
+  <ellipse cx="650" cy="90" rx="340" ry="240" fill="#5da9ff" opacity=".12"/>
+  <g fill="none" stroke="#5da9ff" opacity=".32">
+          <path d="M380 360L520 120L660 360L800 120" stroke-width="2"/>
+          <path d="M420 360L540 160L660 360L780 160" stroke-width="1"/>
+          <path d="M400 240H780M400 300H780" stroke-width="1" stroke-dasharray="7 9"/>
+        </g>
+        <g fill="#5da9ff" opacity=".9"><circle cx="520" cy="120" r="4"/><circle cx="660" cy="360" r="4"/><circle cx="800" cy="120" r="4"/></g>
+  <path d="M112 390H312" stroke="#5da9ff" stroke-width="3"/>
+  <text x="112" y="92" fill="#5da9ff" font-family="Consolas, monospace" font-size="13" letter-spacing="4" opacity=".8">// TECH.LOG</text>
+  <text x="112" y="335" fill="#f5fdff" font-family="Bahnschrift, Segoe UI, sans-serif" font-size="58" font-weight="700" letter-spacing="3">DEBUG</text>
+  <text x="114" y="375" fill="#5da9ff" font-family="Consolas, monospace" font-size="14" letter-spacing="3">SOLVE 404</text>
+  <text x="708" y="410" text-anchor="end" fill="#8bb9d8" font-family="Consolas, monospace" font-size="11" opacity=".55">06 / 0x7F4A</text>
+</svg>

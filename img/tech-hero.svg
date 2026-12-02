@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="48%" stop-color="#071426"/>
+      <stop offset="100%" stop-color="#070b1b"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00e5ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#68e9ff" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridSmall" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#68e9ff" stroke-opacity=".032" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <ellipse cx="1540" cy="210" rx="760" ry="540" fill="url(#cyanGlow)"/>
+  <ellipse cx="300" cy="960" rx="860" ry="620" fill="url(#purpleGlow)"/>
+  <g opacity=".95">
+    <path d="M0 845 L1920 585 V1080 H0Z" fill="#06101f"/>
+    <g fill="none" stroke="#00e5ff" stroke-opacity=".17">
+      <path d="M0 900H1920M0 950H1920M0 1000H1920M0 1050H1920"/>
+      <path d="M240 1080L840 630M480 1080L960 630M720 1080L1080 630M960 1080L1200 630M1200 1080L1320 630M1440 1080L1440 630M1680 1080L1560 630M1920 1080L1680 630"/>
+    </g>
+    <path d="M0 845 L1920 585" stroke="#00e5ff" stroke-opacity=".45" stroke-width="2"/>
+  </g>
+  <g fill="none" stroke="#5bdfff" stroke-opacity=".25">
+    <polygon points="1482,156 1622,236 1622,396 1482,476 1342,396 1342,236" stroke-width="1.5"/>
+    <polygon points="1482,212 1576,266 1576,374 1482,428 1388,374 1388,266" stroke-width="1"/>
+    <circle cx="1482" cy="316" r="234" stroke-dasharray="3 13" stroke-width="1"/>
+    <circle cx="1482" cy="316" r="298" stroke-dasharray="1 18" stroke-width=".8"/>
+  </g>
+  <g fill="#00e5ff" opacity=".8">
+    <circle cx="1482" cy="156" r="4"/><circle cx="1622" cy="236" r="4"/><circle cx="1622" cy="396" r="4"/>
+    <circle cx="1482" cy="476" r="4"/><circle cx="1342" cy="396" r="4"/><circle cx="1342" cy="236" r="4"/>
+  </g>
+  <g fill="none" stroke="url(#lineCyan)" stroke-width="1.4" opacity=".9">
+    <path d="M145 204 H430 L510 284 H734"/>
+    <path d="M1210 100 H1320 L1380 160 H1450"/>
+    <path d="M112 760 H278 L350 688 H520"/>
+  </g>
+  <g fill="#72f4ff">
+    <circle cx="145" cy="204" r="3"/><circle cx="734" cy="284" r="3"/><circle cx="1210" cy="100" r="3"/>
+    <circle cx="1450" cy="160" r="3"/><circle cx="112" cy="760" r="3"/><circle cx="520" cy="688" r="3"/>
+  </g>
+  <g fill="#e8fbff" opacity=".72">
+    <circle cx="194" cy="144" r="1.5"/><circle cx="286" cy="328" r="2"/><circle cx="520" cy="162" r="1.2"/>
+    <circle cx="690" cy="410" r="1.8"/><circle cx="884" cy="202" r="1.5"/><circle cx="1174" cy="404" r="2"/>
+    <circle cx="1760" cy="554" r="1.8"/><circle cx="1662" cy="658" r="1.2"/><circle cx="1010" cy="710" r="1.5"/>
+  </g>
+  <g fill="#8bb9d8" font-family="Consolas, monospace" opacity=".16">
+    <text x="100" y="622" font-size="16">SYSTEM.ONLINE // THINK · BUILD · SHIP</text>
+    <text x="1420" y="900" font-size="14">0x7F4A 0x00E5 0x8B5C</text>
+  </g>
+</svg>
